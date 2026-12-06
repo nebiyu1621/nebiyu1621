@@ -1,6 +1,11 @@
 # Nebiyu Dawit
 
-Designing component-driven interfaces in Figma and building production-ready frontend experiences in React, Next.js, TypeScript, and Tailwind CSS.\nA Design Engineer bridging UI/UX, design systems, and modern frontend engineering.
+<div align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nebiyu1621"><img src="https://www.gitskins.com/api/section/hero?username=nebiyu1621&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112261711%3Fu%3D7fbf19886e21e436034be16936d1077c13bba269%26v%3D4" alt="nebiyu1621 hero visual" /></a>
+</div>
+
+I design component-driven interfaces and design systems in Figma.
+I build production-ready frontend experiences with React, Next.js, TypeScript, and Tailwind CSS.
 
 ## What I'm Building
 
@@ -23,4 +28,10 @@ Designing component-driven interfaces in Figma and building production-ready fro
 
 ## Connect
 
-[GitHub](https://github.com/nebiyu1621)
+<div align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=nebiyu1621&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112261711%3Fu%3D7fbf19886e21e436034be16936d1077c13bba269%26v%3D4" alt="nebiyu1621 social visual" />
+  <br />
+  <a href="https://github.com/nebiyu1621">GitHub</a>
+</div>
+
+<p align="center"><sub>nebiyu dawit · Frontend profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nebiyu1621">GitSkins</a></sub></p>
